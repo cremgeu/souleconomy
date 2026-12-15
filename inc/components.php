@@ -256,8 +256,9 @@ function trust_companies(): array
 {
     return [
         ['IBM', 'ibm', 299, 120, 'Mgr. Bc. Martina Lebedová'],
-        ['Raiffeisen', 'raiffeisen', 448, 120, 'Mirka Blehová'],
+        ['Raiffeisen stavební spořitelna', 'raiffeisen-ss', 480, 91, 'Mirka Blehová'],
         ['Generali Česká pojišťovna', 'generali', 480, 75, 'Šárka Barnová'],
+        ['Capgemini Engineering', 'capgemini', 480, 107, 'Ilona Viznerová'],
         ['Česká spořitelna', 'csas', 266, 120, 'Monika Trsková'],
         ['Toyota', 'toyota', 166, 120, ''],
         ['AGC', 'agc', 345, 120, 'Michaela Zachariášová'],
@@ -287,7 +288,7 @@ function trust_section(): string
         . '<ul class="se-trust-grid">';
     foreach (trust_companies() as $i => [$name, $file, $w, $h, $ref]) {
         // optické vyrovnání velikosti: široká loga nižší, kompaktní vyšší
-        $boost = ['generali' => 1.35, 'veracomp' => 1.1][$file] ?? 1;
+        $boost = ['generali' => 1.35, 'veracomp' => 1.1, 'raiffeisen-ss' => 1.5, 'capgemini' => 1.2][$file] ?? 1;
         $height = (int)round(max(24, min(60, 38 * sqrt(3 / ($w / $h)) * $boost)));
         $inner = '<img src="/img/klienti/' . e($file) . '.png" alt="' . e($name) . '" width="' . $w . '" height="' . $h . '" loading="lazy" decoding="async" style="height:' . $height . 'px">'
             . ($ref !== '' ? '<span class="se-trust-ref">Reference →</span>' : '');
@@ -295,5 +296,7 @@ function trust_section(): string
             . ($ref !== '' ? '<a href="/reference#' . ref_anchor($ref) . '" title="' . e($name) . ' – přečíst referenci">' . $inner . '</a>' : '<span class="se-trust-in" title="' . e($name) . '">' . $inner . '</span>')
             . '</li>';
     }
+    $html .= '<li class="se-rv se-trust-cta" style="transition-delay:' . (count(trust_companies()) * 50) . 'ms"><a href="#kontakt" data-cta="trust">'
+        . '<span class="font-display text-xl text-white">Vaše firma?</span><span class="mt-1 text-xs font-semibold uppercase tracking-widest text-primary">Domluvit konzultaci →</span></a></li>';
     return $html . '</ul></div></section>';
 }

@@ -132,8 +132,7 @@ textarea.se-input { resize: vertical; min-height: 8rem; }
 .se-trust-hd { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 40px; margin-bottom: 36px; }
 .se-trust-hd p { margin: 0; max-width: 44ch; font-size: .95rem; font-weight: 300; line-height: 1.6; color: hsl(var(--muted-foreground)); }
 .se-trust-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid hsl(var(--border)); border-left: 1px solid hsl(var(--border)); }
-@media (min-width: 640px) { .se-trust-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 1024px) { .se-trust-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .se-trust-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
 .se-trust-grid li { position: relative; height: 112px; border-right: 1px solid hsl(var(--border)); border-bottom: 1px solid hsl(var(--border)); transition: background .3s; }
 @media (min-width: 640px) { .se-trust-grid li { height: 140px; } }
 @media (min-width: 1024px) { .se-trust-grid li { height: 160px; } }
@@ -160,3 +159,8 @@ textarea.se-input { resize: vertical; min-height: 8rem; }
 .se-trust-grid img { width: auto; max-width: 78%; object-fit: contain; opacity: .62; transition: opacity .3s, transform .3s; }
 .se-trust-grid li:hover img, .se-trust-grid a:focus-visible img { opacity: 1; transform: scale(1.05); }
 @media (max-width: 639px) { .se-trust-grid img { transform: scale(.85); } .se-trust-grid li:hover img { transform: scale(.9); } }
+
+.se-trust-cta { background: hsl(var(--primary) / .08); }
+.se-trust-cta a { gap: .1rem; }
+.se-trust-cta:hover { background: hsl(var(--primary) / .16); }
+@media (min-width: 1024px) { .se-trust-grid li { height: 150px; } }

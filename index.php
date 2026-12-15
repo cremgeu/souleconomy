@@ -65,8 +65,8 @@ header('Content-Type: text/html; charset=utf-8');
 <link rel="preload" href="/assets/fonts/eb-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=1">
-<link rel="stylesheet" href="/assets/css/app.css?v=5">
-<link rel="stylesheet" href="/assets/css/site.css?v=5">
+<link rel="stylesheet" href="/assets/css/app.css?v=6">
+<link rel="stylesheet" href="/assets/css/site.css?v=6">
 <?php if (!$is404): ?>
 <script type="application/ld+json"><?= json_encode(page_ld($route, $page), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
 <?php endif; ?>
@@ -88,6 +88,6 @@ header('Content-Type: text/html; charset=utf-8');
 <?php readfile(__DIR__ . '/inc/cookie-banner.html'); ?>
 <?php require __DIR__ . '/inc/cookie-modal.php'; ?>
 <script>window.SE_GA4 = <?= json_encode(cfg('ga4_id')) ?>;</script>
-<script src="/assets/js/site.js?v=5" defer></script>
+<script src="/assets/js/site.js?v=6" defer></script>
 </body>
 </html>
