@@ -113,7 +113,9 @@ function page_ld(string $route, array $page): array
                 'description' => $page['description'], 'image' => $img, 'url' => $url,
                 'datePublished' => $page['published'] ?? null, 'dateModified' => $page['lastmod'],
                 'inLanguage' => 'cs-CZ', 'mainEntityOfPage' => $url,
-                'author' => ['@id' => abs_url($page['author'] ?? '/#org')],
+                'author' => isset($page['author'])
+                    ? ['@type' => 'Person', '@id' => abs_url($page['author']), 'name' => 'Ivo Kotek', 'url' => abs_url('/ivo-kotek')]
+                    : ['@id' => abs_url('/#org')],
                 'publisher' => ['@id' => abs_url('/#org')],
             ];
             break;
