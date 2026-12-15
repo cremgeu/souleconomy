@@ -58,7 +58,7 @@ $isIndividual = $preselect === 'Koučink nebo terapie pro mě';
             <legend>Mám zájem o</legend>
             <div class="se-choice-list">
               <?php foreach ($options as $o): ?>
-              <label class="se-choice"><input type="radio" name="interest" value="<?= e($o) ?>"<?= $o === $preselect ? ' checked' : '' ?>><span><?= e($o) ?></span></label>
+              <label class="se-choice<?= str_contains($o, ':') ? ' se-choice-wide' : '' ?>"><input type="radio" name="interest" value="<?= e($o) ?>"<?= $o === $preselect ? ' checked' : '' ?>><span><?= e($o) ?></span></label>
               <?php endforeach; ?>
             </div>
           </fieldset>

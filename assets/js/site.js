@@ -151,7 +151,7 @@
     var val = b.dataset.topic, list = form.querySelector('.se-choice-list'), radio = null;
     $$('input[name=interest]', form).forEach(function (r) { if (r.value === val) radio = r; });
     if (!radio && list) {
-      var lab = document.createElement('label'); lab.className = 'se-choice';
+      var lab = document.createElement('label'); lab.className = 'se-choice se-choice-wide';
       radio = document.createElement('input'); radio.type = 'radio'; radio.name = 'interest'; radio.value = val;
       var sp = document.createElement('span'); sp.textContent = val;
       lab.appendChild(radio); lab.appendChild(sp); list.insertBefore(lab, list.firstChild);
