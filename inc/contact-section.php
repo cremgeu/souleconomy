@@ -54,13 +54,14 @@ $isIndividual = $preselect === 'Koučink nebo terapie pro mě';
           <input type="hidden" name="ts" value="<?= $ts ?>">
           <input type="hidden" name="sig" value="<?= e($sig) ?>">
           <div class="se-hp" aria-hidden="true"><label>Nevyplňujte <input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
-          <label class="se-field"><span>Mám zájem o</span>
-            <select class="se-input" name="interest">
+          <fieldset class="se-field se-choices" id="interest-group">
+            <legend>Mám zájem o</legend>
+            <div class="se-choice-list">
               <?php foreach ($options as $o): ?>
-              <option<?= $o === $preselect ? ' selected' : '' ?>><?= e($o) ?></option>
+              <label class="se-choice"><input type="radio" name="interest" value="<?= e($o) ?>"<?= $o === $preselect ? ' checked' : '' ?>><span><?= e($o) ?></span></label>
               <?php endforeach; ?>
-            </select>
-          </label>
+            </div>
+          </fieldset>
           <div class="se-row">
             <label class="se-field"><span>Jméno a příjmení *</span><input class="se-input" type="text" name="name" required autocomplete="name"></label>
             <label class="se-field"><span>E-mail *</span><input class="se-input" type="email" name="email" required autocomplete="email"></label>

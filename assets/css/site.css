@@ -164,3 +164,24 @@ textarea.se-input { resize: vertical; min-height: 8rem; }
 .se-trust-cta a { gap: .1rem; }
 .se-trust-cta:hover { background: hsl(var(--primary) / .16); }
 @media (min-width: 1024px) { .se-trust-grid li { height: 150px; } }
+
+/* výběr „Mám zájem o“ – volby místo nativního selectu */
+.se-choices { border: 0; padding: 0; margin: 0; min-width: 0; }
+.se-choices legend { padding: 0; margin-bottom: .4rem; font-size: .875rem; color: hsl(var(--foreground) / .85); }
+.se-choice-list { display: flex; flex-wrap: wrap; gap: .5rem; }
+.se-choice { position: relative; cursor: pointer; }
+.se-choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.se-choice span { display: inline-flex; align-items: center; gap: .5rem; border: 1px solid hsl(var(--border)); border-radius: calc(var(--radius) - 4px); background: hsl(var(--card) / .6); padding: .65rem .95rem; font-size: .9rem; line-height: 1.25; color: hsl(var(--foreground) / .85); transition: border-color .2s, background .2s, color .2s; }
+.se-choice span::before { content: ""; flex: none; width: .9rem; height: .9rem; border-radius: 999px; border: 1.5px solid hsl(var(--foreground) / .4); transition: border-color .2s, box-shadow .2s, background .2s; }
+.se-choice:hover span { border-color: hsl(var(--primary) / .6); color: hsl(var(--foreground)); }
+.se-choice input:checked + span { border-color: hsl(var(--primary)); background: hsl(var(--primary) / .12); color: hsl(var(--foreground)); }
+.se-choice input:checked + span::before { border-color: hsl(var(--primary)); background: hsl(var(--primary)); box-shadow: inset 0 0 0 2.5px hsl(var(--card)); }
+.se-choice input:focus-visible + span { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+
+/* checkbox souhlasu v designu webu */
+.se-check input { appearance: none; -webkit-appearance: none; flex: none; width: 1.15rem; height: 1.15rem; margin-top: .1rem; border: 1.5px solid hsl(var(--foreground) / .4); border-radius: 4px; background: hsl(var(--card) / .6); cursor: pointer; transition: border-color .2s, background .2s; display: grid; place-content: center; }
+.se-check input::after { content: ""; width: .55rem; height: .3rem; border-left: 2px solid hsl(var(--primary-foreground)); border-bottom: 2px solid hsl(var(--primary-foreground)); transform: rotate(-45deg) scale(0); transform-origin: center; transition: transform .15s; margin-top: -2px; }
+.se-check input:hover { border-color: hsl(var(--primary) / .7); }
+.se-check input:checked { background: hsl(var(--primary)); border-color: hsl(var(--primary)); }
+.se-check input:checked::after { transform: rotate(-45deg) scale(1); }
+.se-check input:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }

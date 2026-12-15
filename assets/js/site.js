@@ -135,7 +135,7 @@
   });
   var form = $('#poptavka');
   if (form) form.addEventListener('submit', function () {
-    track('form_submit', { interest: form.interest.value, page: location.pathname });
+    var ch = form.querySelector('input[name=interest]:checked'); track('form_submit', { interest: ch ? ch.value : '', page: location.pathname });
   });
   if ($('[data-lead-sent]')) {
     // gtag se načítá asynchronně – počkáme na něj
@@ -148,9 +148,15 @@
   document.addEventListener('click', function (e) {
     var b = e.target.closest('[data-topic]');
     if (!b || !form) return;
-    var sel = form.interest, val = b.dataset.topic, found = false;
-    for (var i = 0; i < sel.options.length; i++) if (sel.options[i].text === val) { sel.selectedIndex = i; found = true; }
-    if (!found) { var o = new Option(val, val, true, true); sel.insertBefore(o, sel.firstChild); sel.value = val; }
+    var val = b.dataset.topic, list = form.querySelector('.se-choice-list'), radio = null;
+    $$('input[name=interest]', form).forEach(function (r) { if (r.value === val) radio = r; });
+    if (!radio && list) {
+      var lab = document.createElement('label'); lab.className = 'se-choice';
+      radio = document.createElement('input'); radio.type = 'radio'; radio.name = 'interest'; radio.value = val;
+      var sp = document.createElement('span'); sp.textContent = val;
+      lab.appendChild(radio); lab.appendChild(sp); list.insertBefore(lab, list.firstChild);
+    }
+    if (radio) radio.checked = true;
     setTimeout(function () { form.querySelector('[name=name]').focus({ preventScroll: true }); }, 600);
   });
 
