@@ -39,7 +39,7 @@ function person(string $route): ?array
         'url'   => $route,
         'name'  => $isIvo ? 'Ivo Kotek' : $p['h1'],
         'role'  => $p['jobTitle'] ?? '',
-        'photo' => $isIvo ? '/img/ivo-kotek.webp' : ($p['image'] ?? ''),
+        'photo' => $isIvo ? '/img/ivo-kotek-portret.webp' : ($p['image'] ?? ''),
     ];
 }
 
@@ -217,7 +217,7 @@ function article_extras(string $route): string
     ];
     $html = '<section class="container-x"><div class="mx-auto max-w-3xl">'
         . '<div class="flex flex-col gap-5 rounded-2xl border border-white/15 bg-white/[0.02] p-6 sm:flex-row sm:items-center sm:p-8">'
-        . '<img src="/img/ivo-kotek.webp" alt="Ivo Kotek" width="96" height="120" loading="lazy" class="h-24 w-24 shrink-0 rounded-xl object-cover object-top">'
+        . '<img src="/img/ivo-kotek-portret.webp" alt="Ivo Kotek" width="96" height="120" loading="lazy" class="h-24 w-24 shrink-0 rounded-xl object-cover object-top">'
         . '<div><span class="eyebrow">Autor článku</span><p class="mt-2 font-display text-xl font-medium text-white">Ivo Kotek</p>'
         . '<p class="mt-1 text-sm font-light leading-relaxed text-foreground/85">Kouč, terapeut a zakladatel Soul Economy. Více než 28 let pracuje s lidmi, jejich rozvojem a výkonem; 800 hodin psychoterapeutického výcviku PCA.</p>'
         . '<a href="/ivo-kotek" class="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline">Více o autorovi ' . icon('arrow-right', 'h-3.5 w-3.5') . '</a></div></div>';
