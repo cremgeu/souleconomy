@@ -55,7 +55,7 @@ function organization_ld(): array
         'name'        => cfg('site_name'),
         'legalName'   => cfg('company'),
         'url'         => abs_url('/'),
-        'logo'        => abs_url('/img/logo.png'),
+        'logo'        => abs_url('/img/soul-economy-logo.png'),
         'image'       => abs_url('/img/og-image.jpg'),
         'email'       => cfg('email'),
         'telephone'   => cfg('phone'),
