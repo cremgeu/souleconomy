@@ -60,11 +60,11 @@ header('Content-Type: text/html; charset=utf-8');
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/img/favicon-512.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Hanken+Grotesk:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap">
-<link rel="stylesheet" href="/assets/css/app.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="preload" href="/assets/fonts/eb-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=1">
+<link rel="stylesheet" href="/assets/css/app.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <?php if (!$is404): ?>
 <script type="application/ld+json"><?= json_encode(page_ld($route, $page), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
 <?php endif; ?>
@@ -82,6 +82,6 @@ header('Content-Type: text/html; charset=utf-8');
 <?php readfile(__DIR__ . '/inc/cookie-banner.html'); ?>
 <?php require __DIR__ . '/inc/cookie-modal.php'; ?>
 <script>window.SE_GA4 = <?= json_encode(cfg('ga4_id')) ?>;</script>
-<script src="/assets/js/site.js?v=1" defer></script>
+<script src="/assets/js/site.js?v=2" defer></script>
 </body>
 </html>

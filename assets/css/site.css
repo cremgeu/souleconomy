@@ -4,6 +4,14 @@
 .skip-link { position: absolute; left: -9999px; top: 0; z-index: 300; padding: .75rem 1rem; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
 .skip-link:focus { left: 1rem; top: 1rem; }
 
+/* hlavní menu: položky se nezalamují, na užších desktopech menší mezery */
+.js-header ul a { white-space: nowrap; }
+.js-header .btn { white-space: nowrap; }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .js-header ul.lg\:flex { gap: 1.25rem; }
+  .js-header ul.lg\:flex > li:has(> a[href="#kontakt"]) { display: none; } /* duplicita s tlačítkem */
+}
+
 /* aktivní položka menu */
 .js-header a[data-active] { color: hsl(var(--foreground)); }
 

@@ -42,6 +42,7 @@ location / { try_files $uri $uri/ /index.php?$query_string; }
 | `llms.txt`, `robots.txt` | pro AI vyhledávače a crawlery |
 | `assets/css/app.css` | původní Tailwind CSS (nesahat, jen nahrazovat) |
 | `assets/css/site.css`, `assets/js/site.js` | doplňky: formulář, karusel, menu, filtr referencí, cookies |
+| `assets/fonts/`, `assets/css/fonts.css` | lokálně hostované fonty EB Garamond a Hanken Grotesk (bez Google Fonts) |
 | `img/` | obrázky převedené do WebP (35 MB → cca 2 MB) |
 
 ## Nová stránka (např. článek na blogu)
@@ -57,5 +58,4 @@ php -S localhost:8000 dev-router.php
 
 ## Známé TODO
 - Logo `img/logo.png` má jen 200×80 px s tmavým pozadím. Ideálně dodat SVG nebo PNG s průhledností ve 2× rozlišení.
-- Google Fonts se načítají z Googlu. Kvůli GDPR je lepší fonty hostovat lokálně (EB Garamond, Hanken Grotesk).
 - Na úvodní stránce a v metodice jsou statistiky (97 %, 500+, 3x), které stojí za ověření a sjednocení.
