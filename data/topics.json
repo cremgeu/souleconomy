@@ -1,0 +1,163 @@
+{
+  "/pro-firmy/hr-jak-ziskat-klicove-zamestnance": {
+    "title": "HR – jak získat klíčové zaměstnance",
+    "category": "Nábory & HR",
+    "lecturers": [
+      "/lektori/renata-haladova",
+      "/ivo-kotek"
+    ],
+    "related": [
+      "/pro-firmy/prioritizace-a-time-management",
+      "/pro-firmy/transformacni-leadership-a-loajalita",
+      "/pro-firmy/tymova-spoluprace"
+    ]
+  },
+  "/pro-firmy/prioritizace-a-time-management": {
+    "title": "Prioritizace a time management 4.0",
+    "category": "Osobní efektivita",
+    "lecturers": [
+      "/ivo-kotek"
+    ],
+    "related": [
+      "/pro-firmy/transformacni-leadership-a-loajalita",
+      "/pro-firmy/tymova-spoluprace",
+      "/pro-firmy/stress-management"
+    ]
+  },
+  "/pro-firmy/transformacni-leadership-a-loajalita": {
+    "title": "Transformační leadership a loajalita k firmě",
+    "category": "Vedení lidí",
+    "lecturers": [
+      "/ivo-kotek",
+      "/lektori/radek-socha"
+    ],
+    "related": [
+      "/pro-firmy/hodnotici-pohovory",
+      "/pro-firmy/tymova-spoluprace",
+      "/pro-firmy/stress-management"
+    ]
+  },
+  "/pro-firmy/tymova-spoluprace": {
+    "title": "Týmová spolupráce",
+    "category": "Týmy & Kultura",
+    "lecturers": [
+      "/ivo-kotek",
+      "/lektori/radek-socha"
+    ],
+    "related": [
+      "/pro-firmy/firemni-kultura-a-mezigeneracni-spoluprace",
+      "/pro-firmy/stress-management",
+      "/pro-firmy/komunikace-v-emocne-narocnych-situacich"
+    ]
+  },
+  "/pro-firmy/stress-management": {
+    "title": "Stress management",
+    "category": "Duševní zdraví",
+    "lecturers": [
+      "/ivo-kotek"
+    ],
+    "related": [
+      "/pro-firmy/komunikace-v-emocne-narocnych-situacich",
+      "/pro-firmy/ms-excel-ze-strasaka-super-vykonny-pomocnik",
+      "/pro-firmy/krizovy-a-bezpecnostni-management"
+    ]
+  },
+  "/pro-firmy/komunikace-v-emocne-narocnych-situacich": {
+    "title": "Komunikace v emočně náročných situacích",
+    "category": "Komunikace",
+    "lecturers": [
+      "/ivo-kotek"
+    ],
+    "related": [
+      "/pro-firmy/ms-excel-ze-strasaka-super-vykonny-pomocnik",
+      "/pro-firmy/krizovy-a-bezpecnostni-management",
+      "/pro-firmy/vyjednavani-a-obchodni-treninky"
+    ]
+  },
+  "/pro-firmy/ms-excel-ze-strasaka-super-vykonny-pomocnik": {
+    "title": "MS Excel – ze strašáka super výkonný pomocník!",
+    "category": "Nástroje & Efektivita",
+    "lecturers": [],
+    "related": [
+      "/pro-firmy/krizovy-a-bezpecnostni-management",
+      "/pro-firmy/vyjednavani-a-obchodni-treninky",
+      "/pro-firmy/firemni-kultura-a-mezigeneracni-spoluprace"
+    ]
+  },
+  "/pro-firmy/krizovy-a-bezpecnostni-management": {
+    "title": "Krizový a bezpečnostní management",
+    "category": "Bezpečnost & Krize",
+    "lecturers": [
+      "/lektori/zdenek-kalvach",
+      "/lektori/blanka-klimesova"
+    ],
+    "related": [
+      "/pro-firmy/vyjednavani-a-obchodni-treninky",
+      "/pro-firmy/firemni-kultura-a-mezigeneracni-spoluprace",
+      "/pro-firmy/hodnotici-pohovory"
+    ]
+  },
+  "/pro-firmy/vyjednavani-a-obchodni-treninky": {
+    "title": "Vyjednávání a obchodní tréninky",
+    "category": "Obchod & Vyjednávání",
+    "lecturers": [
+      "/lektori/samir-al-farra",
+      "/lektori/petr-vojnar"
+    ],
+    "related": [
+      "/pro-firmy/firemni-kultura-a-mezigeneracni-spoluprace",
+      "/pro-firmy/hodnotici-pohovory",
+      "/pro-firmy/manazerske-workshopy"
+    ]
+  },
+  "/pro-firmy/firemni-kultura-a-mezigeneracni-spoluprace": {
+    "title": "Firemní kultura a mezigenerační spolupráce",
+    "category": "Týmy & Kultura",
+    "lecturers": [
+      "/ivo-kotek"
+    ],
+    "related": [
+      "/pro-firmy/tymova-spoluprace",
+      "/pro-firmy/hodnotici-pohovory",
+      "/pro-firmy/manazerske-workshopy"
+    ]
+  },
+  "/pro-firmy/hodnotici-pohovory": {
+    "title": "Hodnotící pohovory",
+    "category": "Vedení lidí",
+    "lecturers": [
+      "/ivo-kotek"
+    ],
+    "related": [
+      "/pro-firmy/transformacni-leadership-a-loajalita",
+      "/pro-firmy/manazerske-workshopy",
+      "/pro-firmy/facilitace-tymu-a-konfliktnich-situaci"
+    ]
+  },
+  "/pro-firmy/manazerske-workshopy": {
+    "title": "Manažerské workshopy",
+    "category": "Strategie & Facilitace",
+    "lecturers": [
+      "/ivo-kotek",
+      "/lektori/radek-socha"
+    ],
+    "related": [
+      "/pro-firmy/facilitace-tymu-a-konfliktnich-situaci",
+      "/pro-firmy/hr-jak-ziskat-klicove-zamestnance",
+      "/pro-firmy/prioritizace-a-time-management"
+    ]
+  },
+  "/pro-firmy/facilitace-tymu-a-konfliktnich-situaci": {
+    "title": "Facilitace týmu a konfliktních situací",
+    "category": "Strategie & Facilitace",
+    "lecturers": [
+      "/ivo-kotek",
+      "/lektori/sriparna-sen"
+    ],
+    "related": [
+      "/pro-firmy/manazerske-workshopy",
+      "/pro-firmy/hr-jak-ziskat-klicove-zamestnance",
+      "/pro-firmy/prioritizace-a-time-management"
+    ]
+  }
+}

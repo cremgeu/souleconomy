@@ -41,7 +41,8 @@ function abs_url(string $path): string
 function nav_attr(string $href): string
 {
     $cur = $GLOBALS['current_route'] ?? '';
-    $active = $cur === $href || ($href !== '/' && str_starts_with($cur, $href . '/'));
+    $active = $cur === $href || ($href !== '/' && str_starts_with($cur, $href . '/'))
+        || ($href === '/lektori' && $cur === '/ivo-kotek');
     return $active ? 'aria-current="page" data-active="1"' : '';
 }
 

@@ -120,4 +120,81 @@
     else if (a === 'close') modal.hidden = true;
     else if (a === 'save') save({ analytics: $('[name="analytics"]', modal).checked, marketing: $('[name="marketing"]', modal).checked });
   });
+
+  /* ---------- měření (GA4 jen po souhlasu; bez souhlasu se nic neodesílá) ---------- */
+  function track(name, params) {
+    if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a, button');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') === 0) track('contact_click', { method: 'phone', page: location.pathname });
+    else if (href.indexOf('mailto:') === 0) track('contact_click', { method: 'email', page: location.pathname });
+    if (a.dataset.cta) track('cta_click', { cta: a.dataset.cta, page: location.pathname });
+  });
+  var form = $('#poptavka');
+  if (form) form.addEventListener('submit', function () {
+    track('form_submit', { interest: form.interest.value, page: location.pathname });
+  });
+  if ($('[data-lead-sent]')) {
+    // gtag se načítá asynchronně – počkáme na něj
+    var tries = 0, t = setInterval(function () {
+      if (typeof window.gtag === 'function' || ++tries > 20) { clearInterval(t); track('generate_lead', { page: location.pathname }); }
+    }, 250);
+  }
+
+  /* ---------- tlačítka s tématem předvyplní formulář ---------- */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-topic]');
+    if (!b || !form) return;
+    var sel = form.interest, val = b.dataset.topic, found = false;
+    for (var i = 0; i < sel.options.length; i++) if (sel.options[i].text === val) { sel.selectedIndex = i; found = true; }
+    if (!found) { var o = new Option(val, val, true, true); sel.insertBefore(o, sel.firstChild); sel.value = val; }
+    setTimeout(function () { form.querySelector('[name=name]').focus({ preventScroll: true }); }, 600);
+  });
+
+  /* ---------- filtr témat (Pro firmy) ---------- */
+  var chips = $$('[data-topic-filter]');
+  if (chips.length) {
+    var cards = $$('[data-group]');
+    function setFilter(f) {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.topicFilter === f)); });
+      cards.forEach(function (c) { var g = c.dataset.group; c.hidden = !(f === 'all' || g === 'all' || g === f); });
+    }
+    chips.forEach(function (c) { c.addEventListener('click', function () { setFilter(c.dataset.topicFilter); track('topic_filter', { filter: c.dataset.topicFilter }); }); });
+    setFilter('all');
+  }
+
+  /* ---------- obsah stránky: zvýraznění aktuální sekce ---------- */
+  var tocLinks = $$('.se-toc-link');
+  if (tocLinks.length && 'IntersectionObserver' in window) {
+    var byId = {};
+    tocLinks.forEach(function (l) { byId[l.getAttribute('href').slice(1)] = l; });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        tocLinks.forEach(function (l) { l.classList.remove('is-active'); });
+        var l = byId[en.target.id];
+        if (l) { l.classList.add('is-active'); l.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    Object.keys(byId).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+  }
+
+  /* ---------- mobilní lišta Zavolat / Napsat ---------- */
+  var mbar = $('.se-mbar'), kontakt = $('#kontakt'), kontaktVisible = false;
+  if (mbar) {
+    document.body.classList.add('has-mbar');
+    if (kontakt && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) { kontaktVisible = en[0].isIntersecting; updBar(); }).observe(kontakt);
+    }
+    function updBar() {
+      var cookieOpen = banner && !banner.hidden;
+      mbar.classList.toggle('is-visible', window.scrollY > 500 && !kontaktVisible && !cookieOpen);
+    }
+    window.addEventListener('scroll', updBar, { passive: true });
+    document.addEventListener('click', function () { setTimeout(updBar, 50); });
+    updBar();
+  }
 })();

@@ -42,5 +42,8 @@
 - [Proč v náročné chvíli nepoužijeme to, co dávno víme?](https://souleconomy.cz/blog/proc-v-narocne-chvili-nepouzijeme-to-co-davno-vime): Znalost není dovednost. A dovednost ještě nemusí být přirozenou součástí našeho jednání. Kritické místo leží mezi „vím“ a „používám“.
 - [Kam mizí energie manažera? 7 míst, kde ji utrácíme, aniž si toho všimneme](https://souleconomy.cz/blog/kam-mizi-energie-manazera-7-mist-kde-ji-utracime-anez-si-toho-vsimneme): Nejvíce nás nemusí stát to, co trvá nejdéle. Duševní energie se nespotřebovává jen objemem práce, ale také způsobem, jakým ji prožíváme.
 
+## Ke stažení
+- [Metodika Soul Economy na jedné stránce (PDF)](https://souleconomy.cz/assets/metodika-soul-economy.pdf)
+
 ## Ostatní
 - [Ochrana osobních údajů](https://souleconomy.cz/ochrana-osobnich-udaju)

@@ -32,6 +32,10 @@ location / { try_files $uri $uri/ /index.php?$query_string; }
 | Cesta | Obsah |
 |---|---|
 | `index.php` | router + layout (title, description, canonical, OG, JSON-LD) |
+| `data/topics.json` | témata pro firmy: kategorie, **lektoři, kteří téma vedou** (ověřit s klientem), související témata |
+| `data/references.json` | reference klientů (úvodní stránka, Pro firmy, profily lektorů) |
+| `inc/components.php` | sdílené bloky: karty lektorů/témat/referencí, „Jak spolupráce probíhá“, drobečky, doplňky detailu tématu, lektora a článku |
+| `assets/metodika-soul-economy.pdf` | metodika na jedné stránce (ke stažení na /metodika) |
 | `data/pages.json` | seznam stránek: route → title, description, H1, typ, datum, obrázek |
 | `pages/*.php` | obsah jednotlivých stránek (HTML převzaté z původního webu) |
 | `inc/header.php`, `inc/footer.php` | hlavička s menu, patička |
@@ -50,6 +54,11 @@ location / { try_files $uri $uri/ /index.php?$query_string; }
 2. Do `data/pages.json` přidejte záznam s `title`, `description`, `h1`, `file`, `type: "article"`, `published`, `lastmod`.
 3. Doplňte odkaz na výpis v `pages/blog.php` (a případně na úvodní stránce).
 Sitemap i JSON-LD se aktualizují automaticky.
+
+## Měření (GA4)
+Po vyplnění `ga4_id` a souhlasu s analytickými cookies se odesílají události:
+`generate_lead` (odeslaná poptávka), `form_submit`, `contact_click` (telefon/e-mail), `cta_click` (parametr `cta` = místo tlačítka: header, topic, lecturer, process, mbar-call, methodology-pdf…), `topic_filter`.
+V GA4 označte `generate_lead` jako klíčovou událost.
 
 ## Lokální test
 ```

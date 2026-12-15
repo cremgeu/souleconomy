@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 require __DIR__ . '/inc/functions.php';
+require __DIR__ . '/inc/components.php';
 
 $path = rawurldecode((string)parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH));
 $path = '/' . trim(preg_replace('#/+#', '/', $path), '/');
@@ -63,8 +64,8 @@ header('Content-Type: text/html; charset=utf-8');
 <link rel="preload" href="/assets/fonts/eb-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=1">
-<link rel="stylesheet" href="/assets/css/app.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/app.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <?php if (!$is404): ?>
 <script type="application/ld+json"><?= json_encode(page_ld($route, $page), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
 <?php endif; ?>
@@ -79,9 +80,13 @@ header('Content-Type: text/html; charset=utf-8');
 <?php require __DIR__ . '/inc/contact-section.php'; ?>
 <?php require __DIR__ . '/inc/footer.php'; ?>
 </div>
+<nav class="se-mbar" aria-label="Rychlý kontakt">
+  <a href="tel:<?= e(cfg('phone')) ?>" class="se-mbar-call" data-cta="mbar-call"><?= icon('phone') ?>Zavolat</a>
+  <a href="#kontakt" class="se-mbar-write" data-cta="mbar-write"><?= icon('mail') ?>Napsat</a>
+</nav>
 <?php readfile(__DIR__ . '/inc/cookie-banner.html'); ?>
 <?php require __DIR__ . '/inc/cookie-modal.php'; ?>
 <script>window.SE_GA4 = <?= json_encode(cfg('ga4_id')) ?>;</script>
-<script src="/assets/js/site.js?v=2" defer></script>
+<script src="/assets/js/site.js?v=3" defer></script>
 </body>
 </html>
