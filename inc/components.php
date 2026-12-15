@@ -251,22 +251,22 @@ function breadcrumbs_html(string $route): string
 
 /* ------------------------------------------------------------ důvěřují nám */
 
-/** Firmy v pásu „Důvěřují nám“; 'ref' = jméno autora reference (odkaz na kartu na /reference). */
+/** Firmy v pásu „Důvěřují nám“: [název, soubor v img/klienti, šířka, výška, autor reference]. */
 function trust_companies(): array
 {
     return [
-        ['IBM', 'Czech Republic', 'Mgr. Bc. Martina Lebedová'],
-        ['Raiffeisen', 'stavební spořitelna', 'Mirka Blehová'],
-        ['Generali', 'Česká pojišťovna', 'Šárka Barnová'],
-        ['Capgemini', 'Engineering', 'Ilona Viznerová'],
-        ['Česká spořitelna', 'Penzijní fond', 'Monika Trsková'],
-        ['TOYOTA', '', ''],
-        ['AGC', 'Bílina', 'Michaela Zachariášová'],
-        ['Mountfield', '', ''],
-        ['ICZ', 'a.s.', 'Jana Sýkorová'],
-        ['Veracomp', '', 'Štěpán Feik'],
-        ['Fiamm', 'Automotive', 'Klára Hrotková'],
-        ['Sprinx Systems', 'a.s.', 'Jiří Jinger'],
+        ['IBM', 'ibm', 299, 120, 'Mgr. Bc. Martina Lebedová'],
+        ['Raiffeisen', 'raiffeisen', 448, 120, 'Mirka Blehová'],
+        ['Generali Česká pojišťovna', 'generali', 480, 75, 'Šárka Barnová'],
+        ['Česká spořitelna', 'csas', 266, 120, 'Monika Trsková'],
+        ['Toyota', 'toyota', 166, 120, ''],
+        ['AGC', 'agc', 345, 120, 'Michaela Zachariášová'],
+        ['Mountfield', 'mountfield', 480, 82, ''],
+        ['ICZ', 'icz', 238, 120, 'Jana Sýkorová'],
+        ['Veracomp', 'veracomp', 480, 105, 'Štěpán Feik'],
+        ['FIAMM', 'fiamm', 251, 120, 'Klára Hrotková'],
+        ['Sprinx Systems', 'sprinx', 322, 120, 'Jiří Jinger'],
+        ['CREMG Czech', 'cremg', 463, 120, ''],
     ];
 }
 
@@ -283,14 +283,16 @@ function trust_section(): string
     $html = '<section class="se-trust" aria-labelledby="trust-h"><div class="container-x">'
         . '<div class="se-trust-hd"><div><span class="eyebrow">Důvěřují nám</span>'
         . '<h2 id="trust-h" class="mt-2 font-display text-[1.75rem] sm:text-[2.2rem] font-medium leading-tight text-white">Firmy, se kterými pracujeme</h2></div>'
-        . '<p>Rozvoj manažerů a týmů pro firmy z IT, financí, průmyslu i obchodu. U většiny si můžete přečíst referenci.</p></div>'
+        . '<p>Rozvoj manažerů a týmů pro firmy z IT, financí, průmyslu i obchodu. U většiny si můžete přečíst jejich referenci.</p></div>'
         . '<ul class="se-trust-grid">';
-    foreach (trust_companies() as $i => [$name, $sub, $ref]) {
-        $inner = '<span class="se-trust-name">' . e($name) . '</span>'
-            . ($sub !== '' ? '<span class="se-trust-sub">' . e($sub) . '</span>' : '')
+    foreach (trust_companies() as $i => [$name, $file, $w, $h, $ref]) {
+        // optické vyrovnání velikosti: široká loga nižší, kompaktní vyšší
+        $boost = ['generali' => 1.35, 'veracomp' => 1.1][$file] ?? 1;
+        $height = (int)round(max(24, min(60, 38 * sqrt(3 / ($w / $h)) * $boost)));
+        $inner = '<img src="/img/klienti/' . e($file) . '.png" alt="' . e($name) . '" width="' . $w . '" height="' . $h . '" loading="lazy" decoding="async" style="height:' . $height . 'px">'
             . ($ref !== '' ? '<span class="se-trust-ref">Reference →</span>' : '');
         $html .= '<li class="se-rv" style="transition-delay:' . ($i * 50) . 'ms">'
-            . ($ref !== '' ? '<a href="/reference#' . ref_anchor($ref) . '" title="Přečíst referenci – ' . e($name) . '">' . $inner . '</a>' : '<span class="se-trust-in">' . $inner . '</span>')
+            . ($ref !== '' ? '<a href="/reference#' . ref_anchor($ref) . '" title="' . e($name) . ' – přečíst referenci">' . $inner . '</a>' : '<span class="se-trust-in" title="' . e($name) . '">' . $inner . '</span>')
             . '</li>';
     }
     return $html . '</ul></div></section>';
