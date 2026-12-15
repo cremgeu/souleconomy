@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /kontakt-odeslat
+
+Sitemap: https://souleconomy.cz/sitemap.xml

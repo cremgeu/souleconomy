@@ -1,0 +1,309 @@
+{
+  "/": {
+    "title": "Soul Economy – soft skills školení, koučink a rozvoj manažerů",
+    "description": "Soft skills školení, koučink a rozvoj manažerů s vlastní metodikou Soul Economy. Více energie, lepší rozhodnutí a měřitelné výsledky pro jednotlivce i firmy.",
+    "h1": "Duševní energie je nový kapitál.",
+    "file": "index.php",
+    "lastmod": "2026-12-12",
+    "type": "page"
+  },
+  "/pro-jednotlivce": {
+    "title": "Koučink a terapie pro jednotlivce | Soul Economy",
+    "description": "Váš život. Vaše cesta. Pomáhám vám najít vlastní odpovědi, porozumět své duševní energii a opřít se s důvěrou o sebe samé — v profesním i osobním životě.",
+    "h1": "Koučink a Terapie pro jednotlivce",
+    "file": "pro-jednotlivce.php",
+    "lastmod": "2026-12-12",
+    "type": "page",
+    "image": "/img/74a52a74-6b41-4fcf-b8ea-53423c585ea8.webp"
+  },
+  "/pro-firmy": {
+    "title": "Firemní vzdělávání a rozvoj týmů | Soul Economy",
+    "description": "Naše interaktivní tréninky soft skills kombinují konkrétní nástroje a techniky s budováním zdravého sebevědomí, zralého leadershipu a osobního růstu.",
+    "h1": "Rozvoj firem a silnějších týmů",
+    "file": "pro-firmy.php",
+    "lastmod": "2026-12-12",
+    "type": "page",
+    "image": "/img/soul-economy-soft-skills-koucink-2.webp"
+  },
+  "/metodika": {
+    "title": "Metodika Soul Economy – soft skills, které přejdou do praxe",
+    "description": "Odborný rámec pro firemní vzdělávání. Vlastní vzdělávací přístup, který propojuje soft skills s psychoterapeutickými a koučovacími principy a mění naučené…",
+    "h1": "Metodika Soul Economy",
+    "file": "metodika.php",
+    "lastmod": "2026-12-12",
+    "type": "page",
+    "image": "/img/soul-economy-soft-skills-koucink.webp"
+  },
+  "/lektori": {
+    "title": "Lektoři a kouči | Soul Economy",
+    "description": "Tým lektorů, koučů a mentorů, kteří pracují s person-centered přístupem a pomáhají jednotlivcům i týmům růst udržitelně.",
+    "h1": "Lektoři Soul Economy",
+    "file": "lektori.php",
+    "lastmod": "2026-12-12",
+    "type": "page",
+    "image": "/img/soul-economy-soft-skills-koucink-2.webp"
+  },
+  "/ivo-kotek": {
+    "title": "Výkon nezačíná v tabulkách. Začíná u člověka. – Kouč, terapeut a zakladatel Soul Economy | Soul Economy",
+    "description": "Více než 28 let pracuji s lidmi, jejich rozvojem a výkonem. Prošel jsem manažerskými rolemi v mezinárodních společnostech, jako jsou Telefónica, Fujitsu nebo…",
+    "h1": "Výkon nezačíná v tabulkách. Začíná u člověka.",
+    "file": "ivo-kotek.php",
+    "lastmod": "2026-12-12",
+    "type": "person",
+    "image": "/img/rozvoj-firemnich-tymu-a-vedeni-2.webp",
+    "jobTitle": "Kouč, terapeut a zakladatel Soul Economy"
+  },
+  "/reference": {
+    "title": "Reference klientů | Soul Economy",
+    "description": "Měřitelný růst, autentická komunikace a udržitelné výsledky. Přečtěte si autentické zkušenosti manažerů, lídrů firem i jednotlivců ze spolupráce s našimi…",
+    "h1": "Co o nás říkají klienti a partneři",
+    "file": "reference.php",
+    "lastmod": "2026-12-12",
+    "type": "page",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/lektori/sriparna-sen": {
+    "title": "Sriparna (Sri) Sen – Koučka, lektorka a konzultantka MBTI | Soul Economy",
+    "description": "Koučka s certifikací ICF (ACC) · Licencovaná konzultantka MBTI · Lektorka · Manažerka v oblasti HR",
+    "h1": "Sriparna (Sri) Sen",
+    "file": "lektori__sriparna-sen.php",
+    "lastmod": "2026-12-12",
+    "type": "person",
+    "image": "/img/sriparna-sri-sen.webp",
+    "jobTitle": "Koučka, lektorka a konzultantka MBTI"
+  },
+  "/lektori/samir-al-farra": {
+    "title": "Samir Al-Farra – Mentor obchodních dovedností | Soul Economy",
+    "description": "Jsou vám tyto situace povědomé? Jsem mentor obchodních dovedností pro jednotlivce a pomáhám podnikatelům a obchodníkům navyšovat úspěšnost v reálných…",
+    "h1": "Samir Al-Farra",
+    "file": "lektori__samir-al-farra.php",
+    "lastmod": "2026-12-12",
+    "type": "person",
+    "image": "/img/samir-al-farra.webp",
+    "jobTitle": "Mentor obchodních dovedností"
+  },
+  "/lektori/petr-vojnar": {
+    "title": "Petr Vojnar – Expert na přesvědčivou komunikaci | Soul Economy",
+    "description": "Jsem expert na přesvědčivou komunikaci, obchodní vystupování a práci s vlivem. Více než 25 let působím v médiích a na pódiích, kde jsem se naučil jediné…",
+    "h1": "Petr Vojnar",
+    "file": "lektori__petr-vojnar.php",
+    "lastmod": "2026-12-12",
+    "type": "person",
+    "image": "/img/petr-vojnar.webp",
+    "jobTitle": "Expert na přesvědčivou komunikaci"
+  },
+  "/lektori/radek-socha": {
+    "title": "Ing. Radek Socha – Kouč, mentor a trenér | Soul Economy",
+    "description": "Více než 25 let působím v mezinárodním B2B prostředí – od rolí obchodníka a sales manažera až po pozici MD a Country Managera v průmyslových a inovačních…",
+    "h1": "Ing. Radek Socha",
+    "file": "lektori__radek-socha.php",
+    "lastmod": "2026-12-12",
+    "type": "person",
+    "image": "/img/ing-radek-socha.webp",
+    "jobTitle": "Kouč, mentor a trenér"
+  },
+  "/lektori/renata-haladova": {
+    "title": "Mgr. Renata Haladová – Executive Search a strategický recruitment | Soul Economy",
+    "description": "Opírám se o více než 15 let praxe v HR, během nichž se mi znovu a znovu potvrzuje jednoduchá pravda: sebelepší produkt neuspěje bez kvalitního týmu a…",
+    "h1": "Mgr. Renata Haladová",
+    "file": "lektori__renata-haladova.php",
+    "lastmod": "2026-12-12",
+    "type": "person",
+    "image": "/img/mgr-renata-haladova.webp",
+    "jobTitle": "Executive Search a strategický recruitment"
+  },
+  "/lektori/zdenek-kalvach": {
+    "title": "Ing. Zdeněk Kalvach – Bezpečnostní poradenství | Soul Economy",
+    "description": "Přes 20 let se věnuji na manažerské pozici ochraně osob v různých nadnárodních organizacích. Několik let jsem řídil bezpečnost českých židovských organizací…",
+    "h1": "Ing. Zdeněk Kalvach",
+    "file": "lektori__zdenek-kalvach.php",
+    "lastmod": "2026-12-12",
+    "type": "person",
+    "image": "/img/ing-zdenek-kalvach.webp",
+    "jobTitle": "Bezpečnostní poradenství"
+  },
+  "/lektori/jan-rudzinskyj": {
+    "title": "Jan Rudzinskyj – Aviatik a mentor. Meditační retreaty v Nepálu, přednášky, konzultace | Soul Economy",
+    "description": "Jsem srdcem i duší aviatik a mentor. Působím jako levé křídlo ve světoznámé akrobatické skupině The Flying Bulls Aerobatic Team. Spolupořádám také známou…",
+    "h1": "Jan Rudzinskyj",
+    "file": "lektori__jan-rudzinskyj.php",
+    "lastmod": "2026-12-12",
+    "type": "person",
+    "image": "/img/jan-rudzinskyj.webp",
+    "jobTitle": "Aviatik a mentor. Meditační retreaty v Nepálu, přednášky, konzultace"
+  },
+  "/blog": {
+    "title": "Blog o duševní energii a výkonu | Soul Economy",
+    "description": "Úvahy a praktické pohledy na duševní energii, výkon a udržitelný rozvoj lidí i týmů.",
+    "h1": "Blog Soul Economy",
+    "file": "blog.php",
+    "lastmod": "2026-12-12",
+    "type": "page",
+    "image": "/img/soul-economy-soft-skills-koucink-2.webp"
+  },
+  "/blog/co-je-dusevni-energie-a-proc-ma-v-praci-svou-ekonomiku": {
+    "title": "Co je duševní energie a proč má v práci svou ekonomiku? | Soul Economy",
+    "description": "Vaše energie má hodnotu. A každý pracovní den rozhodujete, kam ji investujete. Proč to, co umíme, není totéž jako to, co jsme v danou chvíli schopni použít.",
+    "h1": "Co je duševní energie a proč má v práci svou ekonomiku?",
+    "file": "blog__co-je-dusevni-energie-a-proc-ma-v-praci-svou-ekonomiku.php",
+    "lastmod": "2026-09-05",
+    "type": "article",
+    "image": "/img/co-je-dusevni-energie-a-proc-ma-v-praci-svou-ekonomiku.webp",
+    "published": "2026-09-05"
+  },
+  "/blog/proc-v-narocne-chvili-nepouzijeme-to-co-davno-vime": {
+    "title": "Proč v náročné chvíli nepoužijeme to, co dávno víme? | Soul Economy",
+    "description": "Znalost není dovednost. A dovednost ještě nemusí být přirozenou součástí našeho jednání. Kritické místo leží mezi „vím“ a „používám“.",
+    "h1": "Proč v náročné chvíli nepoužijeme to, co dávno víme?",
+    "file": "blog__proc-v-narocne-chvili-nepouzijeme-to-co-davno-vime.php",
+    "lastmod": "2026-08-29",
+    "type": "article",
+    "image": "/img/proc-v-narocne-chvili-nepouzijeme-to-co-davno-vime.webp",
+    "published": "2026-08-29"
+  },
+  "/blog/kam-mizi-energie-manazera-7-mist-kde-ji-utracime-anez-si-toho-vsimneme": {
+    "title": "Kam mizí energie manažera? 7 míst, kde ji utrácíme, aniž si toho všimneme | Soul Economy",
+    "description": "Nejvíce nás nemusí stát to, co trvá nejdéle. Duševní energie se nespotřebovává jen objemem práce, ale také způsobem, jakým ji prožíváme.",
+    "h1": "Kam mizí energie manažera? 7 míst, kde ji utrácíme, aniž si toho všimneme",
+    "file": "blog__kam-mizi-energie-manazera-7-mist-kde-ji-utracime-anez-si-toho-vsimneme.php",
+    "lastmod": "2026-08-22",
+    "type": "article",
+    "image": "/img/kam-mizi-energie-manazera-7-mist-kde-ji-utracime-aniz-si-toh.webp",
+    "published": "2026-08-22"
+  },
+  "/ochrana-osobnich-udaju": {
+    "title": "Ochrana osobních údajů | Soul Economy",
+    "description": "Společnost Soul Economy s.r.o., IČO 298 38 355, se sídlem Na Výsluní 198, 251 66 Mirošovice (dále jen „Soul Economy“, „my“ nebo „správce“), respektuje právo…",
+    "h1": "Zásady ochrany osobních údajů",
+    "file": "ochrana-osobnich-udaju.php",
+    "lastmod": "2026-12-12",
+    "type": "page"
+  },
+  "/pro-firmy/hr-jak-ziskat-klicove-zamestnance": {
+    "title": "HR – jak získat klíčové zaměstnance – firemní školení | Soul Economy",
+    "description": "Jak nacházet zaměstnance v době, kdy lidé na trhu nejsou. Firemní trénink na míru s reálnými kazuistikami z vaší firmy.",
+    "h1": "HR – jak získat klíčové zaměstnance",
+    "file": "pro-firmy__hr-jak-ziskat-klicove-zamestnance.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/prioritizace-a-time-management": {
+    "title": "Prioritizace a time management 4.0 – firemní školení | Soul Economy",
+    "description": "Pořád nestíhám, jsem v pasti a nevím, kde začít. Jak poznám, co jsou skutečné priority. Firemní trénink na míru s reálnými kazuistikami z vaší firmy.",
+    "h1": "Prioritizace a time management 4.0",
+    "file": "pro-firmy__prioritizace-a-time-management.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/transformacni-leadership-a-loajalita": {
+    "title": "Transformační leadership a loajalita k firmě – firemní školení | Soul Economy",
+    "description": "Jak docílím toho, aby lidé chtěli dobrovolně dosahovat firemních cílů a byli loajální. Firemní trénink na míru s reálnými kazuistikami z vaší firmy.",
+    "h1": "Transformační leadership a loajalita k firmě",
+    "file": "pro-firmy__transformacni-leadership-a-loajalita.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/tymova-spoluprace": {
+    "title": "Týmová spolupráce – firemní školení | Soul Economy",
+    "description": "Co dělat, aby spolu lidé spolupracovali a neházeni si klacky pod nohy. Jak nastavit smysluplnou spolupráci. Firemní trénink na míru s reálnými kazuistikami z…",
+    "h1": "Týmová spolupráce",
+    "file": "pro-firmy__tymova-spoluprace.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/stress-management": {
+    "title": "Stress management – firemní školení | Soul Economy",
+    "description": "Jak se ze všeho nezbláznit v profesním i soukromém životě. Firemní trénink na míru s reálnými kazuistikami z vaší firmy.",
+    "h1": "Stress management",
+    "file": "pro-firmy__stress-management.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/komunikace-v-emocne-narocnych-situacich": {
+    "title": "Komunikace v emočně náročných situacích – firemní školení | Soul Economy",
+    "description": "Jak to mám říct, abych druhé neurazil a zároveň ustál své vlastní hranice. Komunikační model PCA pro kritické situace v práci i soukromém životě. Firemní…",
+    "h1": "Komunikace v emočně náročných situacích",
+    "file": "pro-firmy__komunikace-v-emocne-narocnych-situacich.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/ms-excel-ze-strasaka-super-vykonny-pomocnik": {
+    "title": "MS Excel – ze strašáka super výkonný pomocník! – firemní školení | Soul Economy",
+    "description": "Jak přimět Excel spolupracovat, šetřit s ním náš čas a mít o všem v podnikání dokonalý přehled. Firemní trénink na míru s reálnými kazuistikami z vaší firmy.",
+    "h1": "MS Excel – ze strašáka super výkonný pomocník!",
+    "file": "pro-firmy__ms-excel-ze-strasaka-super-vykonny-pomocnik.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/krizovy-a-bezpecnostni-management": {
+    "title": "Krizový a bezpečnostní management – firemní školení | Soul Economy",
+    "description": "Jak přežít život ohrožující situace ve firmě i v soukromí (požár, přírodní katastrofa, aktivní střelec v budově atd.). Firemní trénink na míru s reálnými…",
+    "h1": "Krizový a bezpečnostní management",
+    "file": "pro-firmy__krizovy-a-bezpecnostni-management.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/vyjednavani-a-obchodni-treninky": {
+    "title": "Vyjednávání a obchodní tréninky – firemní školení | Soul Economy",
+    "description": "Jak druhé ovlivnit a zároveň zachovat dobré vztahy (obchodníci, manažeři atd.). Prodej KAM a akvizice. Firemní trénink na míru s reálnými kazuistikami z vaší…",
+    "h1": "Vyjednávání a obchodní tréninky",
+    "file": "pro-firmy__vyjednavani-a-obchodni-treninky.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/firemni-kultura-a-mezigeneracni-spoluprace": {
+    "title": "Firemní kultura a mezigenerační spolupráce – firemní školení | Soul Economy",
+    "description": "Jak docílit, aby lidé rádi chodili do práce a fungovala spolupráce mezi mladší a starší generací. Firemní trénink na míru s reálnými kazuistikami z vaší…",
+    "h1": "Firemní kultura a mezigenerační spolupráce",
+    "file": "pro-firmy__firemni-kultura-a-mezigeneracni-spoluprace.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/hodnotici-pohovory": {
+    "title": "Hodnotící pohovory – firemní školení | Soul Economy",
+    "description": "Jak ze strašáka udělat skvělý motivační nástroj pro manažery a podřízené. Firemní trénink na míru s reálnými kazuistikami z vaší firmy.",
+    "h1": "Hodnotící pohovory",
+    "file": "pro-firmy__hodnotici-pohovory.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/manazerske-workshopy": {
+    "title": "Manažerské workshopy – firemní školení | Soul Economy",
+    "description": "Jsme ve slepé uličce a potřebujeme s něčím pohnout „vpřed“. Firemní trénink na míru s reálnými kazuistikami z vaší firmy.",
+    "h1": "Manažerské workshopy",
+    "file": "pro-firmy__manazerske-workshopy.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/pro-firmy/facilitace-tymu-a-konfliktnich-situaci": {
+    "title": "Facilitace týmu a konfliktních situací – firemní školení | Soul Economy",
+    "description": "V týmu je dusno a nevím, co se děje. Musíme propouštět a potřebujeme stabilizovat stávající tým + podpořit odcházející zaměstnance atd. Firemní trénink na…",
+    "h1": "Facilitace týmu a konfliktních situací",
+    "file": "pro-firmy__facilitace-tymu-a-konfliktnich-situaci.php",
+    "lastmod": "2026-12-12",
+    "type": "service",
+    "image": "/img/particle-wave-background.webp"
+  },
+  "/lektori/blanka-klimesova": {
+    "title": "Ing. Blanka Klimešová | Soul Economy",
+    "description": "Bezpečnost práce, požární ochrana a životní prostředí nejsou jen zákonné povinnosti – jsou to klíčové pilíře úspěšného a moderního podnikání. Dokáži vaší…",
+    "h1": "Ing. Blanka Klimešová",
+    "file": "lektori__blanka-klimesova.php",
+    "lastmod": "2026-12-12",
+    "type": "person",
+    "image": "/img/ing-blanka-klimesova.webp",
+    "jobTitle": ""
+  }
+}

@@ -1,0 +1,56 @@
+/* Doplňky ke stylům převzatým z původního webu (app.css) */
+[hidden] { display: none !important; }
+
+.skip-link { position: absolute; left: -9999px; top: 0; z-index: 300; padding: .75rem 1rem; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
+.skip-link:focus { left: 1rem; top: 1rem; }
+
+/* aktivní položka menu */
+.js-header a[data-active] { color: hsl(var(--foreground)); }
+
+/* karusel lektorů */
+.js-track { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.js-track::-webkit-scrollbar { display: none; }
+.js-track > * { scroll-snap-align: start; }
+
+/* kontaktní formulář */
+.se-form { display: grid; gap: 1.1rem; }
+.se-row { display: grid; gap: 1.1rem; }
+@media (min-width: 640px) { .se-row { grid-template-columns: 1fr 1fr; } }
+.se-field { display: grid; gap: .4rem; font-size: .875rem; color: hsl(var(--foreground) / .85); }
+.se-input { width: 100%; border: 1px solid hsl(var(--border)); background: hsl(var(--card) / .6); color: hsl(var(--foreground)); border-radius: calc(var(--radius) - 4px); padding: .75rem .9rem; font: inherit; font-size: 1rem; transition: border-color .2s, box-shadow .2s; }
+.se-input:focus { outline: none; border-color: hsl(var(--primary) / .8); box-shadow: 0 0 0 3px hsl(var(--primary) / .2); }
+select.se-input { appearance: none; background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%); background-position: calc(100% - 18px) 55%, calc(100% - 13px) 55%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 2.5rem; }
+select.se-input option { background: hsl(var(--card)); }
+textarea.se-input { resize: vertical; min-height: 8rem; }
+.se-check { display: flex; gap: .6rem; align-items: flex-start; font-size: .8125rem; color: hsl(var(--foreground) / .75); line-height: 1.5; }
+.se-check input { margin-top: .2rem; accent-color: hsl(var(--primary)); width: 1rem; height: 1rem; flex: none; }
+.se-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.se-alert { border-radius: calc(var(--radius) - 4px); padding: 1rem 1.25rem; margin-bottom: 1.25rem; font-size: .95rem; }
+.se-alert-ok { border: 1px solid hsl(142 60% 45% / .5); background: hsl(142 60% 45% / .12); }
+.se-alert-err { border: 1px solid hsl(var(--destructive) / .5); background: hsl(var(--destructive) / .12); }
+
+/* přepínače v nastavení cookies */
+.se-toggle { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; cursor: pointer; }
+.se-toggle strong { display: block; font-size: .875rem; font-weight: 600; }
+.se-toggle small { display: block; margin-top: .25rem; font-size: .8125rem; line-height: 1.6; color: hsl(var(--foreground) / .7); font-weight: 300; }
+.se-toggle input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.se-toggle i { flex: none; position: relative; width: 2.75rem; height: 1.5rem; border-radius: 999px; background: hsl(var(--muted)); transition: background .2s; }
+.se-toggle i::after { content: ""; position: absolute; top: .125rem; left: .125rem; width: 1.25rem; height: 1.25rem; border-radius: 999px; background: #fff; transition: transform .2s; }
+.se-toggle input:checked + i { background: hsl(var(--primary)); }
+.se-toggle input:checked + i::after { transform: translateX(1.25rem); }
+.se-toggle input:disabled + i { opacity: .6; }
+.se-toggle input:focus-visible + i { box-shadow: 0 0 0 2px hsl(var(--ring)); }
+
+/* na mobilu menší cookie lišta */
+@media (max-width: 639px) {
+  #cookie-banner { padding: 0 .5rem .5rem; }
+  #cookie-banner > div > div { gap: .75rem; padding: .9rem 1rem; }
+  #cookie-banner p { font-size: .78rem; line-height: 1.45; }
+  #cookie-banner h2, #cookie-banner h3 { font-size: .95rem; }
+  #cookie-banner .flex-col > div:last-child { flex-direction: row; flex-wrap: wrap; gap: .5rem; }
+  #cookie-banner button { padding: .45rem .75rem; font-size: .78rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
