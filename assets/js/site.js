@@ -197,4 +197,21 @@
     document.addEventListener('click', function () { setTimeout(updBar, 50); });
     updBar();
   }
+
+  /* ---------- zobrazení prvků při scrollu ---------- */
+  var rv = $$('.se-rv');
+  if (rv.length) {
+    if ('IntersectionObserver' in window) {
+      var rio = new IntersectionObserver(function (en) {
+        en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); rio.unobserve(x.target); } });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      rv.forEach(function (el) { rio.observe(el); });
+    } else rv.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- skok na konkrétní referenci: zvýraznit kartu ---------- */
+  if (location.hash.indexOf('#ref-') === 0) {
+    var card = document.getElementById(location.hash.slice(1));
+    if (card) card.classList.add('se-ref-hit');
+  }
 })();

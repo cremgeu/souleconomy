@@ -34,9 +34,10 @@ $formError = (string)($_GET['chyba'] ?? '');
 
 header('Content-Type: text/html; charset=utf-8');
 ?><!doctype html>
-<html lang="cs" class="dark">
+<html lang="cs" class="dark no-js">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.remove('no-js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title><?= e($page['title']) ?></title>
 <meta name="description" content="<?= e($page['description']) ?>">
@@ -64,8 +65,8 @@ header('Content-Type: text/html; charset=utf-8');
 <link rel="preload" href="/assets/fonts/eb-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=1">
-<link rel="stylesheet" href="/assets/css/app.css?v=3">
-<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="stylesheet" href="/assets/css/app.css?v=4">
+<link rel="stylesheet" href="/assets/css/site.css?v=4">
 <?php if (!$is404): ?>
 <script type="application/ld+json"><?= json_encode(page_ld($route, $page), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
 <?php endif; ?>
@@ -87,6 +88,6 @@ header('Content-Type: text/html; charset=utf-8');
 <?php readfile(__DIR__ . '/inc/cookie-banner.html'); ?>
 <?php require __DIR__ . '/inc/cookie-modal.php'; ?>
 <script>window.SE_GA4 = <?= json_encode(cfg('ga4_id')) ?>;</script>
-<script src="/assets/js/site.js?v=3" defer></script>
+<script src="/assets/js/site.js?v=4" defer></script>
 </body>
 </html>

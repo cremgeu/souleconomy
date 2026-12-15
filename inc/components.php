@@ -248,3 +248,50 @@ function breadcrumbs_html(string $route): string
         . '<li><a href="' . e($parent) . '">' . e($labels[$parent] ?? $parts[0]) . '</a></li>'
         . '<li aria-current="page">' . e($cur) . '</li></ol></nav>';
 }
+
+/* ------------------------------------------------------------ důvěřují nám */
+
+/** Firmy v pásu „Důvěřují nám“; 'ref' = jméno autora reference (odkaz na kartu na /reference). */
+function trust_companies(): array
+{
+    return [
+        ['IBM', 'Czech Republic', 'Mgr. Bc. Martina Lebedová'],
+        ['Raiffeisen', 'stavební spořitelna', 'Mirka Blehová'],
+        ['Generali', 'Česká pojišťovna', 'Šárka Barnová'],
+        ['Capgemini', 'Engineering', 'Ilona Viznerová'],
+        ['Česká spořitelna', 'Penzijní fond', 'Monika Trsková'],
+        ['TOYOTA', '', ''],
+        ['AGC', 'Bílina', 'Michaela Zachariášová'],
+        ['Mountfield', '', ''],
+        ['ICZ', 'a.s.', 'Jana Sýkorová'],
+        ['Veracomp', '', 'Štěpán Feik'],
+        ['Fiamm', 'Automotive', 'Klára Hrotková'],
+        ['Sprinx Systems', 'a.s.', 'Jiří Jinger'],
+    ];
+}
+
+function ref_anchor(string $name): string
+{
+    // bez závislosti na iconv/locale serveru
+    $s = strtr(mb_strtolower($name), ['á' => 'a', 'č' => 'c', 'ď' => 'd', 'é' => 'e', 'ě' => 'e', 'í' => 'i', 'ň' => 'n',
+        'ó' => 'o', 'ř' => 'r', 'š' => 's', 'ť' => 't', 'ú' => 'u', 'ů' => 'u', 'ý' => 'y', 'ž' => 'z']);
+    return 'ref-' . trim((string)preg_replace('/[^a-z0-9]+/', '-', $s), '-');
+}
+
+function trust_section(): string
+{
+    $html = '<section class="se-trust" aria-labelledby="trust-h"><div class="container-x">'
+        . '<div class="se-trust-hd"><div><span class="eyebrow">Důvěřují nám</span>'
+        . '<h2 id="trust-h" class="mt-2 font-display text-[1.75rem] sm:text-[2.2rem] font-medium leading-tight text-white">Firmy, se kterými pracujeme</h2></div>'
+        . '<p>Rozvoj manažerů a týmů pro firmy z IT, financí, průmyslu i obchodu. U většiny si můžete přečíst referenci.</p></div>'
+        . '<ul class="se-trust-grid">';
+    foreach (trust_companies() as $i => [$name, $sub, $ref]) {
+        $inner = '<span class="se-trust-name">' . e($name) . '</span>'
+            . ($sub !== '' ? '<span class="se-trust-sub">' . e($sub) . '</span>' : '')
+            . ($ref !== '' ? '<span class="se-trust-ref">Reference →</span>' : '');
+        $html .= '<li class="se-rv" style="transition-delay:' . ($i * 50) . 'ms">'
+            . ($ref !== '' ? '<a href="/reference#' . ref_anchor($ref) . '" title="Přečíst referenci – ' . e($name) . '">' . $inner . '</a>' : '<span class="se-trust-in">' . $inner . '</span>')
+            . '</li>';
+    }
+    return $html . '</ul></div></section>';
+}
