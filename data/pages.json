@@ -60,7 +60,8 @@
     "file": "reference.php",
     "lastmod": "2026-12-12",
     "type": "page",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/lektori/sriparna-sen": {
     "title": "Sriparna (Sri) Sen – Koučka, lektorka a konzultantka MBTI | Soul Economy",
@@ -180,7 +181,8 @@
     "h1": "Zásady ochrany osobních údajů",
     "file": "ochrana-osobnich-udaju.php",
     "lastmod": "2026-12-12",
-    "type": "page"
+    "type": "page",
+    "main_class": "container-x max-w-4xl pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/hr-jak-ziskat-klicove-zamestnance": {
     "title": "HR – jak získat klíčové zaměstnance – firemní školení | Soul Economy",
@@ -189,7 +191,8 @@
     "file": "pro-firmy__hr-jak-ziskat-klicove-zamestnance.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/prioritizace-a-time-management": {
     "title": "Prioritizace a time management 4.0 – firemní školení | Soul Economy",
@@ -198,7 +201,8 @@
     "file": "pro-firmy__prioritizace-a-time-management.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/transformacni-leadership-a-loajalita": {
     "title": "Transformační leadership a loajalita k firmě – firemní školení | Soul Economy",
@@ -207,7 +211,8 @@
     "file": "pro-firmy__transformacni-leadership-a-loajalita.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/tymova-spoluprace": {
     "title": "Týmová spolupráce – firemní školení | Soul Economy",
@@ -216,7 +221,8 @@
     "file": "pro-firmy__tymova-spoluprace.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/stress-management": {
     "title": "Stress management – firemní školení | Soul Economy",
@@ -225,7 +231,8 @@
     "file": "pro-firmy__stress-management.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/komunikace-v-emocne-narocnych-situacich": {
     "title": "Komunikace v emočně náročných situacích – firemní školení | Soul Economy",
@@ -234,7 +241,8 @@
     "file": "pro-firmy__komunikace-v-emocne-narocnych-situacich.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/ms-excel-ze-strasaka-super-vykonny-pomocnik": {
     "title": "MS Excel – ze strašáka super výkonný pomocník! – firemní školení | Soul Economy",
@@ -243,7 +251,8 @@
     "file": "pro-firmy__ms-excel-ze-strasaka-super-vykonny-pomocnik.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/krizovy-a-bezpecnostni-management": {
     "title": "Krizový a bezpečnostní management – firemní školení | Soul Economy",
@@ -252,7 +261,8 @@
     "file": "pro-firmy__krizovy-a-bezpecnostni-management.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/vyjednavani-a-obchodni-treninky": {
     "title": "Vyjednávání a obchodní tréninky – firemní školení | Soul Economy",
@@ -261,7 +271,8 @@
     "file": "pro-firmy__vyjednavani-a-obchodni-treninky.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/firemni-kultura-a-mezigeneracni-spoluprace": {
     "title": "Firemní kultura a mezigenerační spolupráce – firemní školení | Soul Economy",
@@ -270,7 +281,8 @@
     "file": "pro-firmy__firemni-kultura-a-mezigeneracni-spoluprace.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/hodnotici-pohovory": {
     "title": "Hodnotící pohovory – firemní školení | Soul Economy",
@@ -279,7 +291,8 @@
     "file": "pro-firmy__hodnotici-pohovory.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/manazerske-workshopy": {
     "title": "Manažerské workshopy – firemní školení | Soul Economy",
@@ -288,7 +301,8 @@
     "file": "pro-firmy__manazerske-workshopy.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/pro-firmy/facilitace-tymu-a-konfliktnich-situaci": {
     "title": "Facilitace týmu a konfliktních situací – firemní školení | Soul Economy",
@@ -297,7 +311,8 @@
     "file": "pro-firmy__facilitace-tymu-a-konfliktnich-situaci.php",
     "lastmod": "2026-12-12",
     "type": "service",
-    "image": "/img/particle-wave-background.webp"
+    "image": "/img/particle-wave-background.webp",
+    "main_class": "pt-28 pb-20 sm:pt-36 sm:pb-28"
   },
   "/lektori/blanka-klimesova": {
     "title": "Ing. Blanka Klimešová | Soul Economy",

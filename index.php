@@ -73,7 +73,7 @@ header('Content-Type: text/html; charset=utf-8');
 <a href="#obsah" class="skip-link">Přeskočit na obsah</a>
 <div class="relative min-h-screen overflow-x-hidden bg-background text-foreground">
 <?php require __DIR__ . '/inc/header.php'; ?>
-<main id="obsah">
+<main id="obsah"<?= !empty($page['main_class']) ? ' class="' . e($page['main_class']) . '"' : '' ?>>
 <?php require __DIR__ . '/pages/' . $page['file']; ?>
 </main>
 <?php require __DIR__ . '/inc/contact-section.php'; ?>
