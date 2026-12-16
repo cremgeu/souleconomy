@@ -66,7 +66,7 @@ header('Content-Type: text/html; charset=utf-8');
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=1">
 <link rel="stylesheet" href="/assets/css/app.css?v=7">
-<link rel="stylesheet" href="/assets/css/site.css?v=9">
+<link rel="stylesheet" href="/assets/css/site.css?v=11">
 <?php if (!$is404): ?>
 <script type="application/ld+json"><?= json_encode(page_ld($route, $page), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?></script>
 <?php endif; ?>

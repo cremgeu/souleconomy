@@ -12,7 +12,7 @@ return [
     'email'         => 'ivo@souleconomy.cz',
     'phone'         => '+420736514254',
     'linkedin'      => 'https://www.linkedin.com/in/ivo-kotek-aa341551/',
-    'youtube'       => '',               // doplnit URL YouTube kanálu (pro JSON-LD sameAs)
+    'youtube'       => 'https://www.youtube.com/@souleconomy',
 
     // Kontaktní formulář
     'mail_to'       => 'ivo@souleconomy.cz',
